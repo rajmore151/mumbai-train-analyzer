@@ -1,0 +1,106 @@
+date,train_no,train_name,line,from_station,to_station,scheduled_dep,actual_dep,scheduled_arr,actual_arr,delay_minutes,day_type,peak_hour,weather,coaches
+01-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,06:05,06:08,06:52,06:57,5,Weekday,Yes,Clear,12
+01-01-2025,11002,Chhatrapati Shivaji Maharaj Terminus Slow,Central,CSMT,Kalyan,06:10,06:10,07:45,07:45,0,Weekday,Yes,Clear,12
+01-01-2025,11003,Thane Fast,Central,Thane,CSMT,06:15,06:20,07:02,07:10,8,Weekday,Yes,Clear,12
+01-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,06:00,06:05,07:35,07:42,7,Weekday,Yes,Clear,12
+01-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,06:05,06:07,07:20,07:24,4,Weekday,Yes,Clear,12
+01-01-2025,21002,Churchgate Borivali Fast,Western,Churchgate,Borivali,06:10,06:10,06:58,06:58,0,Weekday,Yes,Clear,12
+01-01-2025,21003,Virar Fast,Western,Virar,Churchgate,06:00,06:08,07:15,07:25,10,Weekday,Yes,Clear,12
+01-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,06:15,06:18,07:10,07:14,4,Weekday,Yes,Clear,9
+02-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,06:05,06:05,06:52,06:52,0,Weekday,Yes,Clear,12
+02-01-2025,11003,Thane Fast,Central,Thane,CSMT,06:15,06:22,07:02,07:12,10,Weekday,Yes,Clear,12
+02-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,06:05,06:05,07:20,07:20,0,Weekday,Yes,Clear,12
+02-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,06:15,06:15,07:10,07:10,0,Weekday,Yes,Clear,9
+03-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,06:05,06:12,06:52,07:02,10,Weekday,Yes,Clear,12
+03-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,06:00,06:15,07:35,07:55,20,Weekday,Yes,Clear,12
+03-01-2025,21003,Virar Fast,Western,Virar,Churchgate,06:00,06:05,07:15,07:22,7,Weekday,Yes,Clear,12
+03-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,06:15,06:20,07:10,07:17,7,Weekday,Yes,Clear,9
+04-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,06:05,06:06,06:52,06:54,2,Weekend,No,Clear,12
+04-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,06:05,06:05,07:20,07:20,0,Weekend,No,Clear,12
+04-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,06:15,06:16,07:10,07:11,1,Weekend,No,Clear,9
+05-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,06:05,06:05,06:52,06:52,0,Weekend,No,Clear,12
+05-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,06:05,06:08,07:20,07:25,5,Weekend,No,Clear,12
+06-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:10,08:52,08:58,6,Weekday,Yes,Clear,12
+06-01-2025,11002,Chhatrapati Shivaji Maharaj Terminus Slow,Central,CSMT,Kalyan,08:10,08:18,09:45,09:55,10,Weekday,Yes,Clear,12
+06-01-2025,11003,Thane Fast,Central,Thane,CSMT,08:15,08:28,09:02,09:18,16,Weekday,Yes,Clear,12
+06-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,08:00,08:22,09:35,10:00,25,Weekday,Yes,Clear,12
+06-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:15,09:20,09:32,12,Weekday,Yes,Clear,12
+06-01-2025,21002,Churchgate Borivali Fast,Western,Churchgate,Borivali,08:10,08:20,08:58,09:10,12,Weekday,Yes,Clear,12
+06-01-2025,21003,Virar Fast,Western,Virar,Churchgate,08:00,08:18,09:15,09:35,20,Weekday,Yes,Clear,12
+06-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:25,09:10,09:22,12,Weekday,Yes,Clear,9
+07-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:08,08:52,08:56,4,Weekday,Yes,Clear,12
+07-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,08:00,08:12,09:35,09:50,15,Weekday,Yes,Clear,12
+07-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:05,09:20,09:20,0,Weekday,Yes,Clear,12
+07-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:22,09:10,09:19,9,Weekday,Yes,Clear,9
+08-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:15,17:52,18:05,13,Weekday,Yes,Clear,12
+08-01-2025,11002,Chhatrapati Shivaji Maharaj Terminus Slow,Central,CSMT,Kalyan,17:10,17:25,18:45,19:02,17,Weekday,Yes,Clear,12
+08-01-2025,11003,Thane Fast,Central,Thane,CSMT,17:15,17:30,18:02,18:20,18,Weekday,Yes,Clear,12
+08-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,17:00,17:20,18:35,18:58,23,Weekday,Yes,Clear,12
+08-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:18,18:20,18:35,15,Weekday,Yes,Clear,12
+08-01-2025,21002,Churchgate Borivali Fast,Western,Churchgate,Borivali,17:10,17:22,17:58,18:12,14,Weekday,Yes,Clear,12
+08-01-2025,21003,Virar Fast,Western,Virar,Churchgate,17:00,17:15,18:15,18:32,17,Weekday,Yes,Clear,12
+08-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,17:15,17:28,18:10,18:25,15,Weekday,Yes,Clear,9
+09-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:08,17:52,17:56,4,Weekday,Yes,Clear,12
+09-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:10,18:20,18:26,6,Weekday,Yes,Clear,12
+09-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,17:15,17:18,18:10,18:14,4,Weekday,Yes,Clear,9
+10-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:20,17:52,18:10,18,Weekday,Yes,Rain,12
+10-01-2025,11002,Chhatrapati Shivaji Maharaj Terminus Slow,Central,CSMT,Kalyan,17:10,17:35,18:45,19:15,30,Weekday,Yes,Rain,12
+10-01-2025,11003,Thane Fast,Central,Thane,CSMT,17:15,17:45,18:02,18:38,36,Weekday,Yes,Rain,12
+10-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,17:00,17:38,18:35,19:22,47,Weekday,Yes,Rain,12
+10-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:30,18:20,18:50,30,Weekday,Yes,Rain,12
+10-01-2025,21002,Churchgate Borivali Fast,Western,Churchgate,Borivali,17:10,17:32,17:58,18:25,27,Weekday,Yes,Rain,12
+10-01-2025,21003,Virar Fast,Western,Virar,Churchgate,17:00,17:40,18:15,19:02,47,Weekday,Yes,Rain,12
+10-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,17:15,17:50,18:10,18:50,40,Weekday,Yes,Rain,9
+11-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:25,08:52,09:18,26,Weekend,No,Rain,12
+11-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:20,09:20,09:38,18,Weekend,No,Rain,12
+11-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:35,09:10,09:32,22,Weekend,No,Rain,9
+12-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:05,08:52,08:52,0,Weekend,No,Clear,12
+12-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:07,09:20,09:23,3,Weekend,No,Clear,12
+13-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:15,08:52,09:05,13,Weekday,Yes,Clear,12
+13-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,08:00,08:18,09:35,09:55,20,Weekday,Yes,Clear,12
+13-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:12,09:20,09:28,8,Weekday,Yes,Clear,12
+13-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:20,09:10,09:16,6,Weekday,Yes,Clear,9
+14-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:05,08:52,08:52,0,Weekday,Yes,Clear,12
+14-01-2025,21003,Virar Fast,Western,Virar,Churchgate,08:00,08:10,09:15,09:26,11,Weekday,Yes,Clear,12
+14-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:15,09:10,09:10,0,Weekday,Yes,Clear,9
+15-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:22,17:52,18:12,20,Weekday,Yes,Clear,12
+15-01-2025,11002,Chhatrapati Shivaji Maharaj Terminus Slow,Central,CSMT,Kalyan,17:10,17:28,18:45,19:05,20,Weekday,Yes,Clear,12
+15-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:15,18:20,18:32,12,Weekday,Yes,Clear,12
+15-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,17:15,17:25,18:10,18:22,12,Weekday,Yes,Clear,9
+16-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:08,08:52,08:56,4,Weekday,Yes,Clear,12
+16-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,08:00,08:05,09:35,09:40,5,Weekday,Yes,Clear,12
+16-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:05,09:20,09:20,0,Weekday,Yes,Clear,12
+16-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:18,09:10,09:14,4,Weekday,Yes,Clear,9
+17-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:12,17:52,18:00,8,Weekday,Yes,Clear,12
+17-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:05,18:20,18:20,0,Weekday,Yes,Clear,12
+18-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:05,08:52,08:52,0,Weekend,No,Clear,12
+19-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:10,08:52,08:58,6,Weekend,No,Clear,12
+20-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:18,08:52,09:08,16,Weekday,Yes,Clear,12
+20-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,08:00,08:25,09:35,10:02,27,Weekday,Yes,Clear,12
+20-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:20,09:20,09:37,17,Weekday,Yes,Clear,12
+20-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:28,09:10,09:25,15,Weekday,Yes,Clear,9
+21-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:08,17:52,17:56,4,Weekday,Yes,Clear,12
+21-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:05,18:20,18:20,0,Weekday,Yes,Clear,12
+22-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:22,08:52,09:12,20,Weekday,Yes,Clear,12
+22-01-2025,11003,Thane Fast,Central,Thane,CSMT,08:15,08:35,09:02,09:25,23,Weekday,Yes,Clear,12
+22-01-2025,21003,Virar Fast,Western,Virar,Churchgate,08:00,08:15,09:15,09:32,17,Weekday,Yes,Clear,12
+22-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:22,09:10,09:18,8,Weekday,Yes,Clear,9
+23-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:05,17:52,17:52,0,Weekday,Yes,Clear,12
+23-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:12,18:20,18:28,8,Weekday,Yes,Clear,12
+24-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:05,08:52,08:52,0,Weekday,Yes,Clear,12
+24-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:15,09:10,09:10,0,Weekday,Yes,Clear,9
+25-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:08,08:52,08:56,4,Weekend,No,Clear,12
+25-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:05,09:20,09:20,0,Weekend,No,Clear,12
+26-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:05,08:52,08:52,0,Weekend,No,Clear,12
+27-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:15,08:52,09:04,12,Weekday,Yes,Clear,12
+27-01-2025,11004,Kalyan Fast,Central,Kalyan,CSMT,08:00,08:18,09:35,09:55,20,Weekday,Yes,Clear,12
+27-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:10,09:20,09:26,6,Weekday,Yes,Clear,12
+27-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:20,09:10,09:16,6,Weekday,Yes,Clear,9
+28-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:18,17:52,18:08,16,Weekday,Yes,Clear,12
+28-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,17:05,17:05,18:20,18:20,0,Weekday,Yes,Clear,12
+29-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:12,08:52,09:00,8,Weekday,Yes,Clear,12
+29-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,08:15,08:15,09:10,09:10,0,Weekday,Yes,Clear,9
+30-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,08:05,08:05,08:52,08:52,0,Weekday,Yes,Clear,12
+30-01-2025,21001,Churchgate Virar Fast,Western,Churchgate,Virar,08:05,08:08,09:20,09:24,4,Weekday,Yes,Clear,12
+31-01-2025,11001,Chhatrapati Shivaji Maharaj Terminus Fast,Central,CSMT,Thane,17:05,17:10,17:52,17:58,6,Weekday,Yes,Clear,12
+31-01-2025,31001,Belapur Fast,Harbour,Belapur,CST,17:15,17:20,18:10,18:16,6,Weekday,Yes,Clear,9
